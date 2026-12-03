@@ -1,5 +1,7 @@
 # Divinity
 A special Balatro content mod!
+This mod adds the Divine Jokers from Hatchet, without any of the extra features Hatchet adds.
+It also adds Hatchet's difficulty stakes.
 
 This mod requires [Steamodded](https://github.com/Steamodded/smods/releases/latest).
 
@@ -7,6 +9,3 @@ This mod requires [Steamodded](https://github.com/Steamodded/smods/releases/late
 - 30 Jokers
 - 1 Deck
 - New stakes!
-
-# Notes
-This mod ports over former features initially designed for [Hatchet](https://github.com/cosmeggo/Hatchet/) before being scrapped from Versions 2.1 onward.
